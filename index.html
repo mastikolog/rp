@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0d0e0d">
 <title>75TH RANGER REGIMENT // INTERNAL TACTICAL NETWORK</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');
 
 :root {
   --bg: #0f100e;
@@ -21,8 +21,8 @@
   --orange2: #f08a3d;
   --olive: #6f7a58;
   --danger: #c95b42;
-  --mono: 'IBM Plex Mono', 'Courier New', monospace;
-  --sans: 'IBM Plex Sans', Arial, sans-serif;
+  --mono: 'IBM Plex Mono', 'Golos Text', 'Courier New', monospace;
+  --sans: 'Golos Text', Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -36,7 +36,10 @@ body {
   background-attachment: fixed;
   color: var(--text);
   font-family: var(--sans);
-  font-size: 13px;
+  font-size: 14px;
+  line-height: 1.65;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
   overflow-x: hidden;
 }
 
@@ -533,14 +536,14 @@ button { color: inherit; }
   margin: 8px 0 22px;
 }
 .pagehead .num { font: 600 11px var(--mono); color: var(--orange2); }
-.pagehead h2 { font: 600 21px var(--sans); letter-spacing: 0.04em; margin: 0; color: #ece6dc; }
+.pagehead h2 { font: 700 22px/1.3 var(--sans); letter-spacing: 0.04em; margin: 0; color: #ece6dc; }
 .pagehead small { margin-left: auto; font: 9px var(--mono); letter-spacing: 0.12em; color: var(--muted); }
 
 .lead {
   border-left: 2px solid var(--orange);
   padding: 5px 0 5px 18px;
   color: #d3cbc0;
-  font: 14px/1.9 var(--sans);
+  font: 15px/1.8 var(--sans);
   max-width: 980px;
   margin: 0 0 28px;
 }
@@ -548,10 +551,10 @@ button { color: inherit; }
   display: flex;
   align-items: center;
   gap: 12px;
-  margin: 28px 0 13px;
+  margin: 30px 0 14px;
   color: #de9b69;
-  font: 600 10px var(--mono);
-  letter-spacing: 0.15em;
+  font: 600 11px/1.5 var(--mono);
+  letter-spacing: 0.09em;
 }
 .subhead:after {
   content: "";
@@ -575,10 +578,10 @@ button { color: inherit; }
   top: -1px; left: 22px; width: 52px; height: 2px;
   background: var(--orange);
 }
-.dataBlock h3, .normCard h3 { font: 600 15px var(--sans); letter-spacing: 0.04em; color: #ebe4d8; margin: 0 0 12px; }
-.dataBlock p, .dataBlock ol, .dataBlock ul { font: 13px/1.9 var(--sans); color: #c4bdb1; margin: 0; }
+.dataBlock h3, .normCard h3 { font: 700 15px/1.4 var(--sans); letter-spacing: 0.04em; color: #ebe4d8; margin: 0 0 12px; }
+.dataBlock p, .dataBlock ol, .dataBlock ul { font: 14px/1.8 var(--sans); color: #c4bdb1; margin: 0; }
 .dataBlock ol, .dataBlock ul { padding-left: 20px; }
-.dataBlock li { padding-left: 6px; margin: 4px 0; }
+.dataBlock li { padding-left: 6px; margin: 7px 0; }
 .dataBlock li::marker { color: #d18a57; font-weight: 600; }
 
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
@@ -677,17 +680,6 @@ button { color: inherit; }
   color: var(--muted);
 }
 
-/* Creator watermark matches the terminal metadata typography, but stays very faint */
-.mastMeta .creatorWatermark {
-  margin-top: 0;
-  color: rgba(156, 138, 119, 0.13);
-  font: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
-  white-space: nowrap;
-  pointer-events: none;
-  user-select: none;
-}
 
 @media (max-width: 900px) {
   .bootMainGrid { grid-template-columns: 1fr; overflow-y: auto; }
@@ -718,7 +710,7 @@ button { color: inherit; }
 .authRow button { border-radius: 3px; min-height: 44px; margin-left: 0; padding-inline: 22px; }
 .authHint { color: #918779; }
 .hierarchy { display:flex; flex-direction:column; align-items:center; padding: 18px 12px 26px; border:1px solid var(--line); background:linear-gradient(135deg,rgba(33,31,26,.9),rgba(20,21,18,.88)); }
-.hierarchy-node { width:min(100%,430px); padding:17px 20px; text-align:center; border:1px solid var(--line-strong); background:rgba(12,13,11,.88); color:#eee5d9; font:600 13px var(--mono); letter-spacing:.06em; box-shadow:0 0 20px rgba(217,107,36,.08); }
+.hierarchy-node { width:min(100%,430px); padding:17px 20px; text-align:center; border:1px solid var(--line-strong); background:rgba(12,13,11,.88); color:#eee5d9; font:600 14px/1.45 var(--sans); letter-spacing:.025em; box-shadow:0 0 20px rgba(217,107,36,.08); }
 .hierarchy-node.command { border-color:#e58a4a; color:#f2b17e; }
 .hierarchy-node.deputy { border-color:#bd8053; }
 .hierarchy-node.officers { border-color:#8b956e; }
@@ -726,7 +718,114 @@ button { color: inherit; }
 .hierarchy-link { width:2px; height:25px; background:linear-gradient(var(--orange2),rgba(217,107,36,.25)); position:relative; }
 .hierarchy-link:after { content:""; position:absolute; bottom:0; left:-4px; width:8px; height:8px; border-right:2px solid var(--orange2); border-bottom:2px solid var(--orange2); transform:rotate(45deg); }
 @media(max-width:700px){ .authRow {display:grid;grid-template-columns:1fr;} .authPrefix {border:1px solid #4d4136;border-radius:3px;padding:7px 10px;} .authRow input {border-radius:3px;} .authRow button {width:100%;} }
-\n</style>
+
+
+/* ================= TYPOGRAPHY / TOP REGULATIONS ================= */
+.topRules { border-left: 2px solid var(--orange); }
+.topRules h3 { color: #e7a16d; }
+.topRules .ruleGroup { margin-top: 17px; }
+.topRules .ruleGroup:first-of-type { margin-top: 0; }
+.topRules .ruleGroup h4 {
+  margin: 0 0 7px;
+  color: #e1a071;
+  font: 600 14px/1.45 var(--sans);
+}
+.topRules .ruleGroup p {
+  margin: 5px 0;
+  color: #c8c0b5;
+  font: 13.5px/1.75 var(--sans);
+}
+.topRules .ruleNote {
+  margin-top: 20px;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--line);
+  color: #d0a17e;
+  font: 500 13px/1.7 var(--sans);
+}
+
+.governanceNote {
+  margin-top: 14px;
+  border-left: 2px solid var(--orange2);
+  background: rgba(217, 107, 36, 0.055);
+}
+.governanceNote p {
+  color: #d2c8bb;
+  font: 500 14px/1.8 var(--sans);
+}
+.dataBlock strong { color: #f0b17e; font-weight: 700; }
+@media (max-width: 700px) {
+  .topRules .ruleGroup p { font-size: 13px; }
+  .topRules .ruleGroup h4 { font-size: 13.5px; }
+}
+
+
+
+/* ================= PORTAL TYPOGRAPHY =================
+   IBM Plex Mono is used only inside the portal.
+   The boot/loading screen keeps its original Golos Text styling. */
+#app {
+  --portal-font: 'IBM Plex Mono', 'Courier New', monospace;
+  font-family: var(--portal-font);
+}
+#app .brand h1 {
+  font-family: var(--portal-font);
+  font-size: clamp(22px, 3.2vw, 34px);
+  line-height: 1.2;
+  letter-spacing: 0.015em;
+}
+#app .pagehead h2 {
+  font: 700 20px/1.45 var(--portal-font);
+  letter-spacing: 0.025em;
+}
+#app .lead {
+  font: 400 14px/1.9 var(--portal-font);
+}
+#app .dataBlock h3,
+#app .normCard h3 {
+  font: 600 14px/1.65 var(--portal-font);
+  letter-spacing: 0.015em;
+}
+#app .dataBlock p,
+#app .dataBlock ol,
+#app .dataBlock ul {
+  font: 400 13px/1.9 var(--portal-font);
+  letter-spacing: -0.015em;
+}
+#app .dataBlock li {
+  margin: 8px 0;
+}
+#app .topRules .ruleGroup h4 {
+  font: 600 13px/1.7 var(--portal-font);
+}
+#app .topRules .ruleGroup p,
+#app .topRules .ruleNote {
+  font: 400 12.5px/1.9 var(--portal-font);
+}
+#app .governanceNote p {
+  font: 500 13px/1.9 var(--portal-font);
+}
+#app .hierarchy-node {
+  font: 600 13px/1.7 var(--portal-font);
+  letter-spacing: 0;
+}
+#app .normLine {
+  font: 400 11.5px/1.8 var(--portal-font);
+}
+#app .normLine b {
+  font: 600 11px/1.8 var(--portal-font);
+}
+@media (max-width: 700px) {
+  #app .brand h1 { font-size: clamp(20px, 6vw, 28px); }
+  #app .pagehead h2 { font-size: 17px; }
+  #app .lead { font-size: 12.5px; }
+  #app .dataBlock p,
+  #app .dataBlock ol,
+  #app .dataBlock ul { font-size: 11.5px; line-height: 1.85; }
+  #app .topRules .ruleGroup p,
+  #app .topRules .ruleNote { font-size: 11px; }
+}
+
+</style>
 </head>
 <body>
 
@@ -869,7 +968,6 @@ button { color: inherit; }
       <div>CLASSIFICATION: <b>SECRET // NOFORN</b></div>
       <div>CLEARANCE: <b id="clearanceBadge">ALPHA-75</b></div>
       <div>TERMINAL ID: <b>RR-TAC-09</b></div>
-      <div class="creatorWatermark" aria-hidden="true">by .mastika_</div>
     </div>
   </header>
 
@@ -969,29 +1067,89 @@ button { color: inherit; }
     <div class="subhead">2.1 DISCORD ПРАВИЛА</div>
     <div class="dataBlock">
       <ol>
-        <li>Запрещается устраивать/как-то поддерживать конфликты (если вам так это нужно, то идите в ЛС, а не устраивайте цирк). Отсюда вытекает правило — запрещено оскорблять друг друга в общих чатах, для этого идите в лс.</li>
-        <li>Запрещается распространение NSFW контента, ЕРП, расчленёнки и другого контента вызывающего неприятные ощущения.</li>
-        <li>Запрещается оскорбления членов других фракций (если вы хотите высказаться, то для этого существует токс конфликты).</li>
-        <li>Запрещается обсуждения политики (в том числе какая либо свастика или что-то другое связанное с нацизмом).</li>
-        <li>Запрещается ультразвуки и звуки из звуковой панели в голосовых каналах.</li>
-        <li>Запрещается оффтоп в отпусках, объявлениях, информации, правилах, ивентах, голосовании, идеях.</li>
+        <li>Запрещено провоцировать и поддерживать конфликты в общих чатах. Личные разногласия следует решать в личных сообщениях или через руководство.</li>
+        <li><strong>Оскорбления участников 75TH и представителей других фракций запрещены.</strong> Запрещены унижения, травля и намеренные провокации в общих чатах и голосовых каналах.</li>
+        <li>Запрещено распространять NSFW-контент, ERP, материалы с расчленением и другой контент, способный вызвать дискомфорт у участников.</li>
+        <li>Запрещено обсуждать политические темы, а также публиковать символику и материалы, связанные с нацизмом.</li>
+        <li>Запрещено использовать ультразвуки и звуковую панель в голосовых каналах.</li>
+        <li>Запрещён оффтоп в служебных каналах: «Отпуска», «Объявления», «Информация», «Правила», «Ивенты», «Голосование» и «Идеи».</li>
       </ol>
     </div>
 
     <div class="subhead">2.2 ИГРОВЫЕ ПРАВИЛА</div>
     <div class="dataBlock">
       <ol>
-        <li>Запрещается нарушения любых правил Spunk DShH inc..</li>
-        <li>Любые приказы бойцов звания "Офицер" и выше не оспариваются, офицер берет ответственность на себя.</li>
-        <li>Запрещается тиминг с сотрудниками комплекса.</li>
-        <li>Запрещается находится в игре за Фракцию во время отпуска.</li>
-        <li>Запрещается злоупотребление полномочиями во время игры за Фракцию.</li>
-        <li>Запрещается TeamKill “United Raiders Union.”.</li>
-        <li>Запрещается рейдить комплекс без морфа.</li>
-        <li>Запрещается использовать "Detain" не по назначению.</li>
+        <li>Запрещено нарушать правила Spunk DShH inc.</li>
+        <li>Приказы бойцов звания «Офицер» и выше обязательны к исполнению. Ответственность за отданный приказ несёт офицер.</li>
+        <li>Запрещено объединяться или действовать сообща (тимиться) с сотрудниками комплекса.</li>
+        <li>Запрещено находиться в игре за фракцию во время официального отпуска.</li>
+        <li>Запрещено злоупотреблять полномочиями во время игры за фракцию.</li>
+        <li>Запрещено совершать TeamKill участников United Raiders Union.</li>
+        <li>Запрещено проводить рейды на комплекс без морфа.</li>
+        <li>Запрещено использовать Detain не по назначению.</li>
       </ol>
     </div>
+
+    <div class="subhead">2.3 // РЕГЛАМЕНТ РЕЙТИНГОВЫХ БОЁВ</div>
+    <div class="dataBlock topRules">
+      <h3>ИНФОРМАЦИЯ ТОПА</h3>
+
+      <div class="ruleGroup">
+        <h4>1. Механика рейтинговых боёв и перезарядка (КД)</h4>
+        <p>• При поражении в бою за более высокую позицию (например, с 15-го места против 14-го) повторный вызов этому же игроку доступен только через 24 часа.</p>
+        <p>• С 20-го по 11-е место КД между боями отсутствует.</p>
+        <p>• С 10-го по 1-е место действует КД 24 часа после победы.</p>
+      </div>
+
+      <div class="ruleGroup">
+        <h4>2. Условия зачёта победы</h4>
+        <p>• Победа не засчитывается, если о проведении боя за топ не было объявлено заранее в чате 75 (вызовы через ЛС не принимаются).</p>
+        <p>• Все рейтинговые PvP-бои должны быть зафиксированы в специальном канале.</p>
+      </div>
+
+      <div class="ruleGroup">
+        <h4>3. Автоматическое поражение (автолу́з)</h4>
+        <p>• Автолу́з засчитывается, если игрок не ответил на вызов в течение 24 часов.</p>
+        <p>• Автолу́з засчитывается, если игрок добровольно уступил свою позицию.</p>
+        <p>• После получения автолу́за на игрока накладывается запрет на участие в рейтинговых боях сроком на 24 часа.</p>
+        <p>• Автолу́з не засчитывается, если боец официально находится в отпуске.</p>
+      </div>
+
+      <div class="ruleGroup">
+        <h4>4. Формат боя за топ</h4>
+        <p>• Режим: дуэль 1v1 до 5 побед (разминка разрешена по договорённости).</p>
+        <p>• Распределение сторон: атакующий выступает за красную сторону, защищающийся — за синюю.</p>
+        <p>• Разрешённое вооружение: Scar-L (old), CowboyJohn.</p>
+      </div>
+
+      <div class="ruleGroup">
+        <h4>5. Контроль активности (инактив)</h4>
+        <p>• Ежемесячно проводится проверка количества сыгранных PvP (PvP за топ) у каждого участника.</p>
+        <p>• При невыполнении установленной нормы боёв к игроку применяются дисциплинарные меры в соответствии со степенью неактивности.</p>
+      </div>
+
+      <div class="ruleGroup">
+        <h4>6. Наказания</h4>
+        <p>• За умышленную сдачу позиции (отдачу топа) 2 раза подряд игроку выдаётся наказание в виде 2х предупреждений.</p>
+      </div>
+
+      <div class="ruleGroup">
+        <h4>7. Награды</h4>
+        <p>• При достижении 1–3 места игрок получает право запросить морф BEAR или SILENCE на выбор.</p>
+        <p>• При достижении 1-го места игрок получает +1 дополнительный балл за любое мероприятие, а также уникальную роль в отряде.</p>
+      </div>
+
+      <p class="ruleNote">Примечание: руководство оставляет за собой право вносить изменения и дополнения в настоящий регламент.</p>
+    </div>
+
+    <div class="subhead">2.4 // ОБЩИЙ ПОРЯДОК ПРИМЕНЕНИЯ НАКАЗАНИЙ</div>
+    <div class="dataBlock governanceNote">
+      <h3>РЕШЕНИЕ ПО НЕПРЕДУСМОТРЕННЫМ НАРУШЕНИЯМ</h3>
+      <p>Если нарушение или ситуация не описаны в настоящем уставе, решение о мере наказания принимается высшим составом 75TH с учётом обстоятельств и тяжести нарушения.</p>
+    </div>
   </section>
+
+
   <footer class="footer">
     <span>75TH RANGER-REGIMENT // INTERNAL TACTICAL PORTAL</span>
     <span>ALL SESSIONS MONITORED</span>
@@ -1154,6 +1312,8 @@ button { color: inherit; }
       triggerGlitch();
     });
   });
+
+
 // Subtle tactical grid canvas on boot screen
   const canvas = document.getElementById('bootCanvas');
   const ctx = canvas.getContext('2d');
